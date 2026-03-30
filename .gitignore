@@ -1,0 +1,6 @@
+venv/
+_BackUp/
+*.wav
+*.mp4
+__pycache__/
+.DS_Store
